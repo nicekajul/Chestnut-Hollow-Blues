@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="8" fill="#2c3e3a"/>
+  <text x="32" y="44" text-anchor="middle" fill="#efe8da" font-family="Impact, 'Arial Narrow', sans-serif" font-size="38" font-weight="bold">C</text>
+  <line x1="14" y1="52" x2="50" y2="52" stroke="#7e9c98" stroke-width="3" stroke-linecap="round"/>
+</svg>
