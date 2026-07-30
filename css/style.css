@@ -851,6 +851,18 @@ a:hover {
   font-style: normal;
 }
 
+.pull-quote footer a {
+  color: var(--cream);
+  text-decoration: underline;
+  text-decoration-color: rgba(239, 232, 218, 0.35);
+  text-underline-offset: 0.2em;
+  transition: text-decoration-color 180ms ease;
+}
+
+.pull-quote footer a:hover {
+  text-decoration-color: var(--cream);
+}
+
 /* ---------- Home: intro split with stats ---------- */
 
 .intro-split {
