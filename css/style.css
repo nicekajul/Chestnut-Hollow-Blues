@@ -1262,6 +1262,67 @@ a:hover {
   color: var(--cream);
 }
 
+/* ---------- Media card row (About page: secondary videos) ---------- */
+
+.media-card-row {
+  display: grid;
+  gap: 1.5rem;
+  margin-top: 3rem;
+}
+
+@media (min-width: 44em) {
+  .media-card-row {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.media-card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(184, 203, 200, 0.14);
+  border-radius: 8px;
+  padding: 1.25rem;
+}
+
+.media-card .video-embed {
+  max-width: none;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+}
+
+.media-card-label {
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.75rem;
+  color: var(--teal-light);
+  margin: 0 0 0.35rem;
+}
+
+.media-card-title {
+  font-size: 1rem;
+  color: var(--cream);
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin: 0.65rem 0 0.25rem;
+  line-height: 1.25;
+}
+
+.media-card-link {
+  display: inline-block;
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--teal-light);
+  text-decoration: none;
+  margin-top: 0.5rem;
+  transition: color 180ms ease;
+}
+
+.media-card-link:hover {
+  color: var(--cream);
+}
+
 /* theme-list on dark section backgrounds */
 .section-dark .theme-list li {
   color: var(--cream);
